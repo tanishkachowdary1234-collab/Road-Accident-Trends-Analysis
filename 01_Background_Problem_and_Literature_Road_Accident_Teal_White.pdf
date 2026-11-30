@@ -1,0 +1,1156 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 10 0 R 13 0 R 16 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5965
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.152941 .54902 .513725 RG
+1 w
+n 51.02362 802.2047 m 544.252 802.2047 l S
+BT /F1 7 Tf 8.4 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 51.02362 25.51181 Tm (ROAD ACCIDENT TRENDS ANALYSIS) Tj T* ET
+BT 1 0 0 1 540.36 25.51181 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 762.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (BACKGROUND, PROBLEM AND LITERATURE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 710.3622 cm
+q
+.094118 .231373 .356863 rg
+BT 1 0 0 1 0 28 Tm /F2 20 Tf 24 TL (Road Accident Trends Analysis and Predictive) Tj T* (Modelling Using Data Science) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 689.3622 cm
+q
+.258824 .329412 .4 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Project team | Road safety analytics in India) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 669.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Team members) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 570.3622 cm
+q
+.913725 .933333 .952941 rg
+n 0 95 453.5433 -19 re f*
+.094118 .231373 .356863 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Team member) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Roll number) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 62 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (NANDAN KARNATI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 62 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (SE24UMCS014) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (VISHAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (SE24UMCS028) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (RITESH SUTRAVE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (SE24UMCS013) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (TANISHKA KANDULA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (SE24UCSE141) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .760784 .8 RG
+.35 w
+n 0 95 m 453.5433 95 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 95 l S
+n 453.5433 0 m 453.5433 95 l S
+n 0 76 m 453.5433 76 l S
+n 0 57 m 453.5433 57 l S
+n 0 38 m 453.5433 38 l S
+n 0 19 m 453.5433 19 l S
+n 269.2913 0 m 269.2913 95 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 562.3622 cm
+Q
+q
+1 0 0 1 57.02362 536.3622 cm
+q
+.094118 .231373 .356863 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL (1. Introduction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 490.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (Road safety is an important public concern in India because road accidents cause fatalities, injuries and wider social and) Tj T* (economic impacts. Understanding historical patterns and geographical variation can help identify areas that warrant) Tj T* (attention and support evidence-based road-safety analysis.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 445.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (Data science provides methods for inspecting, cleaning, analysing and interpreting accident statistics. Exploratory Data) Tj T* (Analysis \(EDA\) helps reveal patterns, descriptive statistics summarize observations, and machine-learning methods can) Tj T* (explore relationships between historical observations and outcomes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 400.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (This project analyses publicly available Indian road-accident statistics across three dimensions: long-term historical) Tj T* (trends, state-wise distributions and weather-wise totals. It also compares regression models that estimate annual) Tj T* (accident counts from year information.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 380.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (1.1 Problem Statement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 348.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The project aims to analyse road-accident trends in India using historical, state-wise and weather-based datasets. It also) Tj T* (explores whether regression-based machine-learning algorithms can estimate road-accident counts using historical data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 328.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (1.2 Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 309.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Analyse historical road-accident trends in India.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 290.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Identify states with high reported accident counts and compare changes across states.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 271.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Examine accident and fatality distributions under different weather conditions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 252.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Apply regression algorithms to historical accident data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 233.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Compare model performance using MAE, RMSE and R\262.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 213.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (1.3 Scope of the Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 155.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (The study uses publicly available aggregated statistics rather than individual crash records. It includes EDA, descriptive) Tj T* (statistics, correlation analysis, visualization and predictive modelling. The predictive experiment estimates annual) Tj T* (accident counts from the year alone; it does not predict individual accident occurrences. Its scope is constrained by the) Tj T* (small historical sample and limited predictor information.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.086275 0.54902 0.513725 rg
+n
+0 826.2992 595.2756 15.59055 re
+f*
+n
+0 0 6.23622 841.8898 re
+f*
+0.866667 0.952941 0.941176 rg
+n
+6.23622 0 589.0394 9.070866 re
+f*
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 12 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 5686
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.152941 .54902 .513725 RG
+1 w
+n 51.02362 802.2047 m 544.252 802.2047 l S
+BT /F1 7 Tf 8.4 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 51.02362 25.51181 Tm (ROAD ACCIDENT TRENDS ANALYSIS) Tj T* ET
+BT 1 0 0 1 540.36 25.51181 Tm (2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 758.3622 cm
+q
+.094118 .231373 .356863 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL (2. Prior Related Work) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 712.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (Road-accident analysis has been studied using statistical methods and machine learning to understand accident) Tj T* (patterns, contributing factors and severity. Government road-safety reports provide historical counts of accidents,) Tj T* (fatalities and injuries and allow comparisons across regions and time periods.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 667.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (The supplied project report identifies a study by Khanum et al. \(2025\), titled \223A Methodological Framework for Road) Tj T* (Accident Severity Prediction for Indian Highways Using Machine Learning Models.\224 This work is relevant because it) Tj T* (applies machine-learning methods to road-accident data in the Indian context.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 622.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (The present project takes a broader descriptive approach by combining historical trends, state-wise comparisons,) Tj T* (weather-wise statistics and a comparison of regression models. Unlike severity prediction, its predictive target is the) Tj T* (annual total number of accidents, with year as the only input feature.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 596.3622 cm
+q
+.094118 .231373 .356863 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL (3. Research Papers Used) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 563.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL -0.081592 Tw (Table 1 summarizes the research paper explicitly identified in the supplied project report and explains its relevance to this) Tj T* 0 Tw (project.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 474.3622 cm
+q
+.913725 .933333 .952941 rg
+n 0 83 453.5433 -19 re f*
+.094118 .231373 .356863 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 69 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (No.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 33.34646 69 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Paper title) Tj T* ET
+Q
+Q
+q
+1 0 0 1 143.8976 69 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Authors) Tj T* ET
+Q
+Q
+q
+1 0 0 1 206.2598 69 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Year) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 69 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Key contribution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 350.8268 69 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Influence on our work) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL ([1]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 33.34646 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.9 Tm /F1 7.1 Tf 9 TL (A Methodological Framework) Tj T* (for Road Accident Severity) Tj T* (Prediction for Indian Highways) Tj T* (Using Machine Learning) Tj T* (Models) Tj T* ET
+Q
+Q
+q
+1 0 0 1 143.8976 41 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 10.9 Tm /F1 7.1 Tf 9 TL (Khanum, H. et) Tj T* (al.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 206.2598 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 23 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 28.9 Tm /F1 7.1 Tf 9 TL (Applies machine-learning) Tj T* (models to road-accident) Tj T* (severity prediction in the Indian) Tj T* (highway context.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 350.8268 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.9 Tm /F1 7.1 Tf 9 TL (Provides related-work context) Tj T* (for applying machine learning) Tj T* (to Indian road-safety data. Our) Tj T* (project instead analyses) Tj T* (aggregate accident counts and) Tj T* (compares regression models.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .760784 .8 RG
+.35 w
+n 0 83 m 453.5433 83 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 83 l S
+n 453.5433 0 m 453.5433 83 l S
+n 0 64 m 453.5433 64 l S
+n 28.34646 0 m 28.34646 83 l S
+n 138.8976 0 m 138.8976 83 l S
+n 201.2598 0 m 201.2598 83 l S
+n 235.2756 0 m 235.2756 83 l S
+n 345.8268 0 m 345.8268 83 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 467.3622 cm
+Q
+q
+1 0 0 1 57.02362 434.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19.9 Tm /F1 7.1 Tf 9 TL (The supplied report names this research paper but does not provide the complete author list, volume, issue, page range or DOI. Those bibliographic) Tj T* (details have not been guessed. The MoRTH and OpenCity sources listed in the references are dataset/report sources, while the Scikit-learn and) Tj T* (Python-in-science publications document tools; they are not presented here as additional road-accident research papers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 414.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (3.1 Research Gap) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 343.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (The supplied project positions its contribution as a combined descriptive and experimental analysis of Indian) Tj T* (road-accident statistics. It brings together long-term historical trends, state-wise comparisons, weather-wise accident and) Tj T* -0.060291 Tw (fatality totals, and a comparison of three regression algorithms. The predictive experiment is deliberately limited to annual) Tj T* 0 Tw (accident-count estimation using year as the sole feature. The report does not claim a new prediction algorithm or causal) Tj T* (findings.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.086275 0.54902 0.513725 rg
+n
+0 826.2992 595.2756 15.59055 re
+f*
+n
+0 0 6.23622 841.8898 re
+f*
+0.866667 0.952941 0.941176 rg
+n
+6.23622 0 589.0394 9.070866 re
+f*
+Q
+
+
+endstream
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 15 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 6691
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.152941 .54902 .513725 RG
+1 w
+n 51.02362 802.2047 m 544.252 802.2047 l S
+BT /F1 7 Tf 8.4 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 51.02362 25.51181 Tm (ROAD ACCIDENT TRENDS ANALYSIS) Tj T* ET
+BT 1 0 0 1 540.36 25.51181 Tm (3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 758.3622 cm
+q
+.094118 .231373 .356863 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL (4. Datasets Used) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 630.3622 cm
+q
+.913725 .933333 .952941 rg
+n 0 121 453.5433 -19 re f*
+.094118 .231373 .356863 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 107 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Dataset) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 107 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Period) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 107 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Key contents) Tj T* ET
+Q
+Q
+q
+1 0 0 1 333.8189 107 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (Project use) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 79 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 10.9 Tm /F1 7.1 Tf 9 TL (State-wise road-accident) Tj T* (statistics \(OpenCity\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 88 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (2020\2262024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 79 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 10.9 Tm /F1 7.1 Tf 9 TL (State/UT; annual accident counts;) Tj T* (year-on-year change and rankings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 333.8189 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19.9 Tm /F1 7.1 Tf 9 TL (State comparisons, top-state) Tj T* (ranking and percentage-change) Tj T* (analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 10.9 Tm /F1 7.1 Tf 9 TL (Historical road-accident statistics) Tj T* (\(MoRTH\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 51 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (1970\2262019) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 10.9 Tm /F1 7.1 Tf 9 TL (Accidents, persons killed/injured, population,) Tj T* (vehicles, road length and rates) Tj T* ET
+Q
+Q
+q
+1 0 0 1 333.8189 33 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19.9 Tm /F1 7.1 Tf 9 TL (Historical trends, descriptive) Tj T* (statistics, correlations and) Tj T* (regression) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 10.9 Tm /F1 7.1 Tf 9 TL (Weather-wise road-accident) Tj T* (statistics \(MoRTH\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (2014 and 2016) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180.748 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 10.9 Tm /F1 7.1 Tf 9 TL (State/UT totals for accidents, persons killed) Tj T* (and injured by weather category) Tj T* ET
+Q
+Q
+q
+1 0 0 1 333.8189 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 10.9 Tm /F1 7.1 Tf 9 TL (Weather-category totals and) Tj T* (descriptive comparison) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .760784 .8 RG
+.35 w
+n 0 121 m 453.5433 121 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 121 l S
+n 453.5433 0 m 453.5433 121 l S
+n 0 102 m 453.5433 102 l S
+n 0 65 m 453.5433 65 l S
+n 0 28 m 453.5433 28 l S
+n 113.3858 0 m 113.3858 121 l S
+n 175.748 0 m 175.748 121 l S
+n 328.8189 0 m 328.8189 121 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 623.3622 cm
+Q
+q
+1 0 0 1 57.02362 565.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (The cleaned historical dataset contains 29 observations and 16 columns after removal of the additional CAGR summary) Tj T* -0.118793 Tw (row and conversion of the year field to numeric form. The state-wise dataset has 39 rows and 14 columns in the notebook) Tj T* 0 Tw (before removal of the All India aggregate for state comparisons. The weather dataset has 37 rows and 65 columns. The) Tj T* (datasets have different time periods and levels of aggregation, so they are analysed separately rather than merged.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 545.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (4.1 Dataset Preparation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 487.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (The CSV datasets were loaded in Google Colab using Pandas. The notebook inspected dimensions, column names,) Tj T* (data types and missing values. The historical working copy removed the CAGR summary row, converted Years to) Tj T* (numeric values and sorted observations chronologically. State-wise accident-count fields were converted to numeric) Tj T* (values after removing commas; the All India aggregate was excluded when ranking individual states.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 467.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (4.2 Research Questions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 448.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  How have accident counts, fatalities and injuries changed across the historical observations from 1970 to 2019?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 416.3622 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Which Indian states recorded the largest accident counts in 2024, and how did selected states change from 2020 to) Tj T* (2024?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 397.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  How are recorded accidents and fatalities distributed across the available weather categories?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 365.3622 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  How do Linear Regression, Decision Tree Regression and Random Forest Regression compare when year is the only) Tj T* (predictor?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 345.3622 cm
+q
+.152941 .54902 .513725 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (4.3 Analytical Methods) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 326.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Line graphs for historical accident, fatality and injury trends.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 307.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Descriptive statistics including mean, standard deviation, minimum, maximum and quartiles.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 288.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Correlation matrix and heatmap for numerical historical variables.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 269.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Bar charts and line graphs for state-wise comparisons and percentage changes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 250.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Weather-category aggregation and bar-chart comparisons.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 231.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg (\177) Tj (  Chronological train/test evaluation of three regression models.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.086275 0.54902 0.513725 rg
+n
+0 826.2992 595.2756 15.59055 re
+f*
+n
+0 0 6.23622 841.8898 re
+f*
+0.866667 0.952941 0.941176 rg
+n
+6.23622 0 589.0394 9.070866 re
+f*
+Q
+
+
+endstream
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 18 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 2498
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.152941 .54902 .513725 RG
+1 w
+n 51.02362 802.2047 m 544.252 802.2047 l S
+BT /F1 7 Tf 8.4 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 51.02362 25.51181 Tm (ROAD ACCIDENT TRENDS ANALYSIS) Tj T* ET
+BT 1 0 0 1 540.36 25.51181 Tm (4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 758.3622 cm
+q
+.094118 .231373 .356863 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL (5. References) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 725.3622 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg ([1] Khanum, H. et al. \(2025\). \223A Methodological Framework for Road Accident Severity Prediction for Indian Highways) Tj T* (Using Machine Learning Models.\224 ) Tj /F3 9 Tf (MethodsX) Tj /F1 9 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 693.3622 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg ([2] Ministry of Road Transport and Highways \(MoRTH\), Government of India. ) Tj /F3 9 Tf (Road Accidents in India: 2019) Tj /F1 9 Tf (. Historical) Tj T* (road-accident statistics, 1970\2262019.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 661.3622 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg ([3] Ministry of Road Transport and Highways \(MoRTH\), Government of India. ) Tj /F3 9 Tf (Road Accidents Classified According to) Tj T* (Type of Weather Condition during 2014 and 2016) Tj /F1 9 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 642.3622 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf 0 0 0 rg ([4] OpenCity. ) Tj /F3 9 Tf (Road Accidents in India 2024) Tj /F1 9 Tf (. State-wise road-accident statistics, 2020\2262024.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 610.3622 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg ([5] Pedregosa, F. et al. \(2011\). \223Scikit-learn: Machine Learning in Python.\224 ) Tj /F3 9 Tf (Journal of Machine Learning Research) Tj /F1 9 Tf (, 12,) Tj T* (2825\2262830.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 578.3622 cm
+q
+BT 1 0 0 1 0 17 Tm 13 TL /F1 9 Tf 0 0 0 rg ([6] McKinney, W. \(2010\). \223Data Structures for Statistical Computing in Python.\224 ) Tj /F3 9 Tf (Proceedings of the 9th Python in Science) Tj T* (Conference) Tj /F1 9 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 563.3622 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 7.1 Tf 9 TL (The supplied project report does not provide publisher URLs or DOIs for these entries. They have therefore not been added.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.086275 0.54902 0.513725 rg
+n
+0 826.2992 595.2756 15.59055 re
+f*
+n
+0 0 6.23622 841.8898 re
+f*
+0.866667 0.952941 0.941176 rg
+n
+6.23622 0 589.0394 9.070866 re
+f*
+Q
+
+
+endstream
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000134 00000 n 
+0000000183 00000 n 
+0000000436 00000 n 
+0000006453 00000 n 
+0000006560 00000 n 
+0000006667 00000 n 
+0000006779 00000 n 
+0000006894 00000 n 
+0000007150 00000 n 
+0000012889 00000 n 
+0000012997 00000 n 
+0000013253 00000 n 
+0000019997 00000 n 
+0000020105 00000 n 
+0000020361 00000 n 
+0000022912 00000 n 
+trailer
+<<
+/Size 19
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+23020
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [20 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 20 0 R] >> >> >>
+endobj
+19 0 obj
+<< /Length 24276 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‘jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^Æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:a7e8bcba-78cf-4b1d-a20a-89b08a31148d   ûjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-11-30T15:21:18.694272ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estart\ìflength^‘dnamenjumbf manifestcalgfsha256dhashX p N¢<˚Lp!Ÿu,™@¥1Ì-Â∏Rô’] Û>Ïcpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:05463146-7538-4f0f-b3ef-b5ab9a67a9bctclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:a7e8bcba-78cf-4b1d-a20a-89b08a31148d/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX >Õt”fÇÃ≤J,3ZX≥ƒ_Ò	´	Ç(”Ó££ÂÃGé¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX +‡Â(F)ÿGÍÙ˙∞ÀCdÈæˆc·?0M—hdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYã0Çá	*ÜHÜ˜†Çx0Çt10	`ÜHe 0Åá*ÜHÜ˜	†xv0t
++Éø0010	`ÜHe  º⁄Ç8ôolÀË˚eH+·7 ZgG»>„G\§ÂÓ1á!üP7K[È
+˝20261130152128.951225Z0Ä	 ¥ïèﬂ6´r†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" ÆÌAÛ˘AyÍ$°—¥4Îà5—qLkH=∆-<u$ŒJ0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄNµìf√/≤OÔµÑç≥ëTÊ•z<V˙¢ñ˝%RQ™*Âyƒ¬$ZŸuÙÜEädC·¢}*˚„O1Vq¸∫îQ•ê/\˚”™:Òº¿~qbjY°{P˙jÚ		ôL%ì	•Ö  á
+:a¸XŸÁ6À”*óÀK<Èë∏"ã˚¯“‰ÙcÌ›Ú=ø4Ñ∏ëñÌyuzo!ÉíH∏„€‹˙&=hÑ,Úˆ∑ΩÓZ„'ÃÔèºoY!;* —*X≠wD–+p¢»Ìö˙ñb•ÙAN∏v
+˚é)ÏLp=™Si.$-éπ¨Ü,cxBQ•˜YgEÍ˚yDNc3ø…ﬂÿÏô«≥øi∑†ë zÅÀÖXµ®hyq]Có»›U∂ÁrwiÅ~æGı]¡˜óQ÷A”C0EÜ¸&F_ªΩºJN,∞Å.¨'™Ç√«>ö¿m"8\|i?á:ÔaÒ)K˛îÒóxÅZõ≈:~µ+∑¶ﬂoâXgAaË⁄	’ÈíJO∏aÌ U’S–erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢Àcól‚ù≠‡-e&¶:tiô20261130140337Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261130140337Z†20261207140336Z°"0 0	+020161202140337Z°#0!0	+0˛/˘@˚gWªô‰‹NÚ0	*ÜHÜ˜ ÇÅ R„œ[~ ¬âVãˇ∏˘Ç@Ïf&Ù&«Ü.ËÀC∫íû‘∆îÜE€ä[£WcT,¬≥
+πN≠ºr¯åtMÏúu?=U°ÌÇ^∂≈Ö¡∫"òÆõ°™©yDó[vØZÒñÿi∫¨nŸ¯R∏å√m—‡©K|Q¢Ñ»≈≥jÈW<„Ï]cc>ù(£YJ±äíº¯;’Ä™òJñ∞’ñªÏ,±Ø6ñ⁄5tN2'"ÜπN-ìËônúÓwÉ⁄ˆ(®›_å7ú¬#®µ€ˇ∏Z∫!r9~˛~VÌ÷ä8[)aR˘¢q†hïNp#O,ÉbH™’ˇé¯˜Yp7ìWÜÊp$∏78Zb≠˘ówÅ.7™∏l±≈Âä&]Ê=éëÖ€/p‘∑É»≠1\|é¥vÍ(∫cJs:;∆f°ìCë9+∏a	@Ø¶ü·¨èÈ]gr]êAGfƒ"JÌ¶QóÍ‹~%*K§ˇÓnUÙÍœW8}‰<[ñˇÀ†Ç10Ç-0Ç)0Ç†97«k˜”!òS§¢°îR/0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111802Z271104111801Z0M10	UUS10U
+SSl Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ≤›W §¢∫øºÇ	≤Ï~ö|j>˝&ùˆ#zdÍµ9´3±ÀùüüLK≥/„æÁ}VŒµXl°/È@d¸·∞ıuî€ßæjH*àV#ïMJ˙ö,M/µp˜é&ÆR⁄8Ê<∫<o9î‡£ShoñyC]ÑÙ†9·Jìp¨ÖÜΩµ?°Æìi_⁄"]iÈ7• 5æk©´g¯  5JD?y¨JtyøüSj±øÏ∏*—G¨ø±ªÅhïHf"c9‹Ï⁄ÀrŸ√◊IÛËÌG.VòÅ~œÔÀÛóN¶zÊQÛm‡bÆ‘éê·Eúˆ∆GËÈâ„W„Ä2JTååy4jµ≠î.ã»¿¬§Üáá¿•_ÇÖ9hˇıÙòÀY†¬¨:ùïà"fn,_ÀAqÒY4≤88…˜Åˇ,GQ( •ö H±¥J=Cà ¡?ˆU"ƒÚ£Y˜≤÷ ˘dK˝ƒ®N4°^◊aÂ‡m¶πiõE°ß‘èH≥≈æ¡õ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0UÀcól‚ù≠‡-e&¶:tiô0UˇÄ0	*ÜHÜ˜ Ç 
+r—⁄Z>t["_© /˚Ü2º&Í≈x“F}p91‹ádcwÏÜûÇ%z—æ√«∏ÆL“FåJÍ”•øØÅ@–Ò˝$~tñÜòâ; ﬁc˚'ÙsqH“PõÃhæÓÁmW'°Ÿñ˘ƒ@ÜÉ›ª~ÇÃ8–¥ñ»±rÇ@`åöÙq“Vòä
+å°+L8 Ö™ΩïöæﬁáÛ{ºa<f.√**(<uI\√ãV¨%∂3«!'y(’?ypπNŸÑ.ûÌu∞ƒ	‘Ó˙|Êgkñ€M†F	H√	Ô4—8%v»z@É∫a¸|Éº‚,„‚Yû∞VÖ6˝˘Î¢!ká-â3("Ö3zñWq\Aπo¬dFÈ[Ü“>ç~Ù˝}ÃîA÷™50ÃM"zÓÖÚÆ#ÿ€`ÉÏπÙ†KîÏ	Ú=S“ømjåˇø»÷∏Íê<UmiÓ¨kPIÿe¬⁄/ÚaË9í‡;O“ÒﬂΩ“
+∏ã«ïtçPogZÒ∑f}∆ÿ=®/]êvä∞Ü<â¢6%ß5,®$ø–Q~·≈M”$R>•≠ﬂ¢¯gÓÓ˝˙ôíÛ:˛i(ÙeI÷`_˚ ◊‡ËPﬁÅ<	fÄ/à
+'U¥˚¶û*xW˘CÜ'Bx˛â◊≈Ï=.Ç¸eôkZYBÉÒ#Ü”≠≠%&hp¡‘ÿ˚'®ªLÏ¶ƒ∏5∑‹ïcpadY&u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ˆY ú¥H î√¥%•!æ´ø\ÍFNWÎMg^Oås _Ú¸ˇ6‡@√2ÂoÀ⁄j9Ùò∏,GπÊP⁄iu°¸ç&Õ˜ƒ¯ïêS(#5˘˜¡Ùö2!õÃ9É'“˚8dYèır‘õ›
+ ËÊtèã*SÙÿE˙˚”!Îs”lêœÆsíËï¶	)∫“∏û2∂ÑrÇafRÉÇK⁄5·K÷x…Œ∆ypM∏ÚÌÉ‘ä¯iö⁄òD.PäXúÀŒã}s≠…Òá‹eg1ˆk%ÛyîGµ™*-|‹VelLfSrı[ÔßAΩÛÓYÄÂ8sSq¡∫ﬂΩÜ6ZDåÉ≈‚w“ÓU
+endstream
+endobj
+20 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 19 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000023479 00001 n 
+19 2
+0000023614 00000 n 
+0000047993 00000 n 
+trailer
+<< /Size 21 /Root 3 1 R /Prev 23020 >>
+startxref
+48189
+%%EOF
